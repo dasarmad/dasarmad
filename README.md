@@ -1,61 +1,76 @@
 # Muhammad Sarmad
 
-## AI Engineer | Python Backend Developer | Django Developer | Automation Engineer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=2E9EF7&center=false&vCenter=false&width=700&lines=AI+Engineer;Python+Backend+Developer;Django+%7C+FastAPI;LLM+%7C+RAG+%7C+AI+Agents;Cloud+%7C+Automation+Engineer" />
 
-<div align="center">
+## Intro
 
-<img src="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,nodejs,aws,gcp" />
+I'm an AI Engineer & Python Backend Developer. I build scalable backend systems, AI-powered applications, automation platforms, and cloud-native solutions.
 
-</div>
+I specialize in designing production-ready applications using Python, Django, FastAPI, REST APIs, AI/ML technologies, LLM applications, RAG pipelines, vector databases, and intelligent automation workflows.
 
-I build AI-powered applications, scalable backend systems, automation platforms, and cloud-native solutions.
+My focus is on building reliable systems that combine backend engineering, artificial intelligence, automation, and cloud infrastructure to solve real-world business problems.
 
-My expertise includes **Python, Django, Artificial Intelligence, Machine Learning, RAG systems, API integrations, automation workflows, databases, and cloud infrastructure.**
-
----
-
-# Technical Skills
-
-## Programming Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,cpp" />
-
-</div>
+Feel free to explore my repositories and connect if you'd like to collaborate on AI-powered applications, backend systems, automation solutions, and scalable software architecture.
 
 ---
 
-# Backend Development
+# Professional Highlights
 
-<div align="center">
+### Backend Engineering
+
+Built scalable backend applications using Python, Django, Flask, FastAPI, Node.js, and Express.js with clean architecture, API-first design, authentication systems, and database-driven applications.
+
+### AI Applications & LLM Systems
+
+Developing AI-powered solutions using LLMs, RAG architectures, embeddings, semantic search, AI agents, MCP integrations, and intelligent automation workflows.
+
+### API & Integration Engineering
+
+Experienced in designing and integrating REST APIs, GraphQL APIs, SOAP APIs, Webhooks, OAuth authentication, JWT-based systems, and third-party SaaS integrations.
+
+### Automation Engineering
+
+Building business automation workflows using Python scripts, n8n, Selenium, APIs, webhooks, and workflow orchestration systems to reduce manual operations.
+
+### Full-Stack Development
+
+Developing modern applications using React, Vue.js, Next.js, TypeScript, JavaScript, Node.js, and backend frameworks with scalable API integrations.
+
+### Cloud & Infrastructure
+
+Deploying and managing applications using Google Cloud Platform, AWS, Docker, serverless architectures, cloud databases, and modern DevOps practices.
+
+### Data & AI Infrastructure
+
+Working with SQL databases, NoSQL databases, vector databases, embeddings, and AI-focused data pipelines for intelligent applications.
+
+---
+
+# My Skills
+
+## Backend & Architecture
 
 <img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,nodejs,express" />
 
-</div>
-
-- Django Architecture (MVT)
-- Django REST Framework
-- REST API Development
+- Python Backend Development
+- Django & Django REST Framework
+- FastAPI
+- Flask
+- Node.js & Express.js
+- REST API Architecture
 - Authentication & Authorization
+- JWT & OAuth
 - Middleware
-- ORM Design
-- Background Tasks
 - WebSockets
-- API Integrations
 - Microservice Concepts
 
 ---
 
-# Artificial Intelligence & Machine Learning
-
-<div align="center">
+## AI & ML
 
 <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch" />
 
-</div>
-
-AI Engineering:
+### AI & Intelligent Automation
 
 - Large Language Models (LLMs)
 - Generative AI Applications
@@ -65,16 +80,11 @@ AI Engineering:
 - Prompt Engineering
 - Embeddings
 - Semantic Search
+- Vector Search
 - Document Intelligence
 - AI Automation
 
-Data & ML:
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py" />
-
-</div>
+### Machine Learning & Data
 
 - NumPy
 - Pandas
@@ -86,33 +96,9 @@ Data & ML:
 
 ---
 
-# AI Databases & Vector Search
+## Frontend
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,supabase" />
-
-</div>
-
-- PostgreSQL + pgvector
-- Supabase Vector
-- Pinecone
-- ChromaDB
-- FAISS
-- Redis Vector Search
-- Embedding Storage
-- Knowledge Bases
-- Semantic Retrieval Systems
-
----
-
-# Frontend Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,html,css,tailwind,bootstrap" />
-
-</div>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,vite,html,css,tailwind,bootstrap" />
 
 - React.js
 - Vue.js
@@ -127,51 +113,54 @@ Data & ML:
 
 ---
 
-# Automation & Integration
+## Backend & APIs
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=selenium" />
-
-</div>
-
-- n8n Workflow Automation
-- Selenium Browser Automation
-- Web Scraping
-- Data Extraction
-- API Automation
-- Webhooks
-- Business Process Automation
-
----
-
-# API Development & Testing
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=postman,graphql" />
-
-</div>
+<img src="https://skillicons.dev/icons?i=postman,graphql,nodejs" />
 
 - REST APIs
 - GraphQL
 - SOAP APIs
-- OAuth
-- JWT Authentication
-- API Documentation
+- Webhooks
 - API Testing
+- API Documentation
+- OAuth Integrations
+- JWT Authentication
+- Third-party API Integrations
 
 ---
 
-# Cloud & DevOps
+## Databases & Storage
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase" />
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,firebase,supabase" />
+### SQL Databases
 
-</div>
+- PostgreSQL
+- MySQL
+- SQLite
+- SQL Server
+- MariaDB
 
-## Google Cloud Platform
+### NoSQL & AI Storage
+
+- MongoDB
+- Redis
+- Firestore
+- Supabase
+- PostgreSQL + pgvector
+- Pinecone
+- ChromaDB
+- FAISS
+- Vector Databases
+- Embedding Storage
+
+---
+
+## Cloud, DevOps & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,firebase,supabase,githubactions" />
+
+### Google Cloud Platform
 
 - Cloud Run
 - Cloud Functions
@@ -180,8 +169,9 @@ Data & ML:
 - Cloud Build
 - Pub/Sub
 - IAM
+- Firebase Services
 
-## AWS
+### Amazon Web Services
 
 - EC2
 - Lambda
@@ -191,61 +181,61 @@ Data & ML:
 - CloudWatch
 - IAM
 
-## Infrastructure
+### Infrastructure
 
 - Docker
 - Docker Compose
 - Linux
 - Server Deployment
 - Cloud Architecture
+- CI/CD Pipelines
+- GitHub Actions
 
 ---
 
-# Databases
+## Automation & Tools
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=selenium" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase" />
-
-</div>
-
-## SQL
-
-- PostgreSQL
-- MySQL
-- SQLite
-- SQL Server
-- MariaDB
-
-## NoSQL
-
-- MongoDB
-- Redis
-- Firestore
-
-## AI Data Storage
-
-- Vector Databases
-- pgvector
-- Pinecone
-- ChromaDB
-- FAISS
+- n8n Workflow Automation
+- Selenium Automation
+- Web Scraping
+- Data Extraction
+- Workflow Automation
+- Scheduled Jobs
+- Business Process Automation
 
 ---
 
-# Connect
+# What Makes Me Different
 
-<div align="center">
+I combine **Backend Engineering + AI Engineering + Automation + Cloud Infrastructure** into one complete development approach.
+
+Instead of building isolated applications, I focus on creating connected systems where backend services, AI models, databases, APIs, and automation workflows work together as a scalable ecosystem.
+
+---
+
+# GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dasarmad&show_icons=true&theme=transparent)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=dasarmad&theme=transparent)
+
+![GitHub Followers](https://img.shields.io/github/followers/dasarmad?style=flat)
+![GitHub Stars](https://img.shields.io/github/stars/dasarmad?style=flat)
+
+---
+
+## Connect
 
 <img src="https://skillicons.dev/icons?i=linkedin,github,gmail" />
 
-</div>
+LinkedIn: https://www.linkedin.com/in/muhammad-sarmad-dogar/
 
-LinkedIn:
-https://www.linkedin.com/in/muhammad-sarmad-dogar/
+GitHub: https://github.com/dasarmad
 
-Email:
-sarmadnawab7@gmail.com
+Email: sarmadnawab7@gmail.com
 
-GitHub:
-https://github.com/dasarmad
+---
+
+Python Backend Developer · AI Engineer · Django · FastAPI · LLM Applications · RAG Pipelines · AI Agents · Vector Databases · Automation Systems · Cloud Architecture · Production-Ready Applications
