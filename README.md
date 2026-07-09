@@ -1,6 +1,6 @@
 # Muhammad Sarmad
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=2E9EF7&center=false&vCenter=false&width=700&lines=AI+Engineer+Python+Backend+Developer;Django+%7C+FastAPI;LLM+%7C+RAG+%7C+AI+Agents;Cloud+%7C+Automation+Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=2E9EF7&center=false&vCenter=false&width=700&lines=AI+Engineer+%7C+Python+Developer;Django+%7C+FastAPI;LLM+%7C+RAG+%7C+AI+Agents;Cloud+%7C+Automation+Engineer" />
 
 ## Intro
 
