@@ -2,16 +2,15 @@
 
 ## AI Engineer | Python Backend Developer | Django Developer | Automation Engineer
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,nodejs,aws,gcp" />
+
+</div>
 
 I build AI-powered applications, scalable backend systems, automation platforms, and cloud-native solutions.
 
-My expertise includes **Python, Django, Artificial Intelligence, Machine Learning, RAG systems, API integrations, automation workflows, databases, and cloud infrastructure**.
+My expertise includes **Python, Django, Artificial Intelligence, Machine Learning, RAG systems, API integrations, automation workflows, databases, and cloud infrastructure.**
 
 ---
 
@@ -19,25 +18,24 @@ My expertise includes **Python, Django, Artificial Intelligence, Machine Learnin
 
 ## Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,cpp" />
+
+</div>
 
 ---
 
 # Backend Development
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/DRF-800000?style=flat)
-![Flask](https://img.shields.io/badge/Flask-black?style=flat&logo=flask)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-black?style=flat&logo=express)
+<div align="center">
 
-Skills:
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,nodejs,express" />
+
+</div>
 
 - Django Architecture (MVT)
+- Django REST Framework
 - REST API Development
 - Authentication & Authorization
 - Middleware
@@ -51,9 +49,11 @@ Skills:
 
 # Artificial Intelligence & Machine Learning
 
-![OpenAI](https://img.shields.io/badge/Generative_AI-412991?style=flat&logo=openai&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch" />
+
+</div>
 
 AI Engineering:
 
@@ -68,11 +68,16 @@ AI Engineering:
 - Document Intelligence
 - AI Automation
 
-Machine Learning:
+Data & ML:
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas)
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=py" />
+
+</div>
+
+- NumPy
+- Pandas
 - Data Processing
 - Data Analysis
 - Feature Engineering
@@ -83,8 +88,11 @@ Machine Learning:
 
 # AI Databases & Vector Search
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,supabase" />
+
+</div>
 
 - PostgreSQL + pgvector
 - Supabase Vector
@@ -100,17 +108,17 @@ Machine Learning:
 
 # Frontend Development
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)
+<div align="center">
 
-Skills:
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,html,css,tailwind,bootstrap" />
+
+</div>
 
 - React.js
 - Vue.js
+- Next.js
 - TypeScript
 - JavaScript ES6+
-- Next.js
 - Vite
 - HTML5
 - CSS3
@@ -121,24 +129,29 @@ Skills:
 
 # Automation & Integration
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium)
+<div align="center">
 
-- Workflow Automation
-- Browser Automation
-- Selenium Automation
+<img src="https://skillicons.dev/icons?i=selenium" />
+
+</div>
+
+- n8n Workflow Automation
+- Selenium Browser Automation
 - Web Scraping
+- Data Extraction
 - API Automation
 - Webhooks
 - Business Process Automation
-- Data Extraction
 
 ---
 
 # API Development & Testing
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postman,graphql" />
+
+</div>
 
 - REST APIs
 - GraphQL
@@ -152,9 +165,13 @@ Skills:
 
 # Cloud & DevOps
 
-## Google Cloud Platform
+<div align="center">
 
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud)
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,firebase,supabase" />
+
+</div>
+
+## Google Cloud Platform
 
 - Cloud Run
 - Cloud Functions
@@ -163,11 +180,8 @@ Skills:
 - Cloud Build
 - Pub/Sub
 - IAM
-- Firebase Services
 
-## Amazon Web Services
-
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat&logo=amazonaws)
+## AWS
 
 - EC2
 - Lambda
@@ -179,10 +193,6 @@ Skills:
 
 ## Infrastructure
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase)
-
 - Docker
 - Docker Compose
 - Linux
@@ -193,10 +203,13 @@ Skills:
 
 # Databases
 
-## SQL
+<div align="center">
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,supabase" />
+
+</div>
+
+## SQL
 
 - PostgreSQL
 - MySQL
@@ -209,20 +222,30 @@ Skills:
 - MongoDB
 - Redis
 - Firestore
-- Firebase Realtime Database
+
+## AI Data Storage
+
+- Vector Databases
+- pgvector
+- Pinecone
+- ChromaDB
+- FAISS
 
 ---
 
 # Connect
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin)
+<div align="center">
 
-LinkedIn: https://www.linkedin.com/in/muhammad-sarmad-dogar/
+<img src="https://skillicons.dev/icons?i=linkedin,github,gmail" />
 
-![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail)
+</div>
 
+LinkedIn:
+https://www.linkedin.com/in/muhammad-sarmad-dogar/
+
+Email:
 sarmadnawab7@gmail.com
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
-
+GitHub:
 https://github.com/dasarmad
